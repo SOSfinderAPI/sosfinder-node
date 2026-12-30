@@ -1,0 +1,23 @@
+{
+  "name": "sosfinder",
+  "version": "0.1.0",
+  "description": "JavaScript and TypeScript client for SOSfinder: US business registry search, UCC liens, sanctions screening and KYB.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["secretary-of-state", "business-search", "kyb", "ucc", "sanctions", "ofac", "compliance"],
+  "homepage": "https://www.sosfinder.com",
+  "repository": { "type": "git", "url": "git+https://github.com/SOSfinderAPI/sosfinder-node.git" },
+  "bugs": "https://github.com/SOSfinderAPI/sosfinder-node/issues",
+  "author": "SOSfinder <support@sosfinder.com>",
+  "license": "MIT"
+}
